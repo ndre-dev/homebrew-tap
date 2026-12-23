@@ -5,12 +5,14 @@ cask "unghost" do
   url "https://github.com/ndre-dev/Unghost/releases/download/v#{version}/Unghost.zip"
   name "Unghost"
   desc "Menu bar app that clears extra Claude icons from the Dock"
-  homepage "https://ndre.dev/unghost"
+  homepage "https://github.com/ndre-dev/Unghost"
 
   livecheck do
     url :url
     strategy :github_latest
   end
+
+  deprecate! date: "2026-12-23", because: :discontinued
 
   depends_on macos: :ventura
 
@@ -27,12 +29,10 @@ cask "unghost" do
   zap trash: "~/Library/Preferences/io.github.andrecamm.claudedockclean.plist"
 
   caveats <<~EOS
-    Unghost clears the extra icons already in the Dock. To stop new ones
-    appearing, install the guard from the source repository:
+    Unghost is retired and gets no more updates. If you installed the guard,
+    remove it from your clone of the source repository:
 
-      git clone https://github.com/ndre-dev/Unghost.git
-      python3 Unghost/guard/patch.py --install
-
-    Keep the cloned folder. The guard's login item runs from it.
+      git pull
+      python3 guard/patch.py --uninstall
   EOS
 end
