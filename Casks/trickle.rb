@@ -1,6 +1,6 @@
 cask "trickle" do
-  version "1.3.0"
-  sha256 "88bbe13e7abcaac8e7603bdda9b1a3bfca7fa64b513101e1aa345868d2b65eda"
+  version "1.4.0"
+  sha256 "d67ac71e7870ad46ebca248b5764580194061a11b0468246592166ccb06c58f3"
 
   url "https://github.com/ndre-dev/Trickle/releases/download/v#{version}/Trickle.zip"
   name "Trickle"
