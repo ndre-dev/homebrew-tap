@@ -1,4 +1,4 @@
-cask "stow" do
+cask "stow-app" do
   version "1.0.0"
   sha256 "339b99e62da992a3653e3599e324e5a763bce5f009beaa13634b088b2d972105"
 
