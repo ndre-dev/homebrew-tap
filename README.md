@@ -5,6 +5,7 @@ Homebrew casks for my small macOS tools.
 | Cask | What it does | Install |
 |---|---|---|
 | [Trickle](https://ndre.dev/trickle) | Shows live charging wattage in the menu bar | `brew install ndre-dev/tap/trickle` |
+| [Stow](https://github.com/ndre-dev/Stow) | Sorts loose files into folders with Apple's on-device model | `brew install --cask ndre-dev/tap/stow` |
 | [Unghost](https://github.com/ndre-dev/Unghost) (retired) | Clears extra Claude icons from the Dock | `brew install ndre-dev/tap/unghost` |
 
 ## Install
