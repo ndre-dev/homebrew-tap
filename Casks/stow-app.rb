@@ -5,7 +5,7 @@ cask "stow-app" do
   url "https://github.com/ndre-dev/Stow/releases/download/v#{version}/Stow.zip"
   name "Stow"
   desc "Sorts loose files into folders with Apple's on-device model"
-  homepage "https://github.com/ndre-dev/Stow"
+  homepage "https://ndre.dev/stow"
 
   livecheck do
     url :url
